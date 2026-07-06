@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+
+    <img src="logo-Yavirac-actualizado.png" alt="Logo">
+
+    <div class="contenido">
+        <h1>Instituto Yavirac</h1>
+        <h2>Biblioteca del Yavirac</h2>
+
+        <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/hCgXueGHXVU?si=vRRIyJkji5eM2Exm"
+            title="YouTube video player"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+        <h2>Encuesta de la Biblioteca</h2>
+
+        <form action="" method="post">
+
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="correo">Correo Electrónico:</label><br>
+            <input type="email" id="correo" name="correo" required><br><br>
+
+            <label for="carrera">Carrera:</label><br>
+            <select id="carrera" name="carrera" required>
+                <option value="">Seleccione una carrera</option>
+                <option value="Desarrollo de Software">Desarrollo de Software</option>
+                <option value="Diseño de Modas">Diseño de Modas</option>
+                <option value="Marketing">Marketing</option>
+            </select><br><br>
+
+            <label for="frecuencia">¿Con qué frecuencia visita la biblioteca?</label><br>
+            <select id="frecuencia" name="frecuencia" required>
+                <option value="">Seleccione una opción</option>
+                <option value="Diariamente">Diariamente</option>
+                <option value="Varias veces por semana">Varias veces por semana</option>
+                <option value="Una vez por semana">Una vez por semana</option>
+                <option value="Una vez al mes">Una vez al mes</option>
+                <option value="Casi nunca">Casi nunca</option>
+            </select><br><br>
+
+            <input type="submit" value="Enviar">
+
+        </form>
+
+    </div>
+
+</body>
+</html>
